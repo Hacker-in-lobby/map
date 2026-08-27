@@ -3,7 +3,7 @@ import * as THREE from "three";
 import GUI from "lil-gui";
 
 function loadWorld(scene, worldOctree) {
-  const loader = new GLTFLoader().setPath("/public/models/");
+  const loader = new GLTFLoader().setPath("./public/models/");
 
   loader.load("collision-world.glb", (gltf) => {
     scene.add(gltf.scene);
