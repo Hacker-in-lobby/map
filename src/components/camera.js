@@ -22,7 +22,7 @@ function createCamera(scene) {
   camera.add(gunHolder);
 
   const loader = new GLTFLoader();
-  loader.load("/public/models/FpsRig.glb", (gltf) => {
+  loader.load("./public/models/FpsRig.glb", (gltf) => {
     const gun = gltf.scene;
     gun.scale.set(0.08, 0.08, 0.08);
     gun.position.set(0, 0, 0);
